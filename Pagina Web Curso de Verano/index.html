@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Curso de Verano 2025</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Banner principal -->
+  <header class="banner">
+    <h1>Curso de Verano 2025</h1>
+    <p>¡Aprende, diviértete y haz nuevos amigos este verano!</p>
+    <a href="#inscripcion" class="btn">Inscríbete Ahora</a>
+  </header>
+
+  <!-- Sección: Sobre el curso -->
+  <section id="sobre">
+    <h2>¿Qué es el Curso de Verano?</h2>
+    <p>
+      Nuestro curso de verano está diseñado para niños y jóvenes que quieran aprender
+      nuevas habilidades mientras se divierten. Ofrecemos actividades educativas,
+      deportivas, tecnológicas y artísticas.
+    </p>
+  </section>
+
+  <!-- Sección: Actividades -->
+  <section id="actividades">
+    <h2>Actividades Destacadas</h2>
+    <div class="accordion">
+      <button class="accordion-btn">⚽ Deportes</button>
+      <div class="accordion-content">
+        <p>Fútbol, básquetbol, natación y juegos en equipo para mantenerte activo y saludable.</p>
+      </div>
+
+      <button class="accordion-btn">🎨 Arte y Creatividad</button>
+      <div class="accordion-content">
+        <p>Pintura, música, teatro y manualidades para despertar tu lado artístico.</p>
+      </div>
+
+      <button class="accordion-btn">💻 Tecnología</button>
+      <div class="accordion-content">
+        <p>Programación básica, robótica y diseño digital para explorar el mundo tecnológico.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: Fechas y horarios -->
+  <section id="fechas">
+    <h2>Fechas y Horarios</h2>
+    <ul>
+      <li>📅 Inicio: 15 de Julio 2025</li>
+      <li>📅 Fin: 15 de Agosto 2025</li>
+      <li>🕘 Horario: Lunes a Viernes, 9:00 am - 2:00 pm</li>
+    </ul>
+  </section>
+
+  <!-- Sección: Inscripción -->
+  <section id="inscripcion">
+    <h2>Inscripciones Abiertas</h2>
+    <p>Completa tu inscripción antes del 10 de julio para asegurar tu lugar.</p>
+    <a href="#" class="btn">Formulario de Inscripción</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Curso de Verano | Contacto: info@cursodeverano.com</p>
+  </footer>
+
+  <script>
+    // Script para el acordeón de actividades
+    const buttons = document.querySelectorAll('.accordion-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('active');
+        const content = btn.nextElementSibling;
+        if (content.style.maxHeight) {
+          content.style.maxHeight = null;
+        } else {
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
